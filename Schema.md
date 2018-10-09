@@ -52,6 +52,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `boba_shop_name`  | string    | not null
+`address`            | string    | not null
 `city`            | string    | not null
 
 * `Shop has_many Events`
