@@ -47,6 +47,7 @@
       5: {
         id: 5,
         boba_shop_name: "Bobaba Guys",
+        address: "825 Battery Street, San Francisco, 94123"
         city: "San Francisco"
       },
     }
