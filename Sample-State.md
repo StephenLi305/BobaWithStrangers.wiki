@@ -2,38 +2,47 @@
 {
   entities: {
     user: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         name: "Tiffani Pak"
         email: "tiffanipak@gmail.com",
-        host?: false,
-        password_digest: "qwertyuiopasdfghjklzxcvbnm"
-        session_token: "1234567890"
+      },
+      2: {
+        id: 2,
+        name: "David Webz"
+        email: "dWebz@gmail.com",
       },
     }
     event: {
-      1: {
-        id: 1,
-        host_id: 11,
-        shop_id: 4,
-        seats: [2, 15],
-        date: 10/31/2018,
-        time: 7:00PM
+      3: {
+        id: 3,
+        host_id: 1,
+        shop_id: 5,
+        guests_table_id: 4,
+        date: "10/31/2018",
+        time: "7:00PM"
       },
     }
-    shop: {
+
+    guests_table_id: {
       4: {
         id: 4,
-        boba_shop_name: "Boba Guys",
-        city: "San Francisco",
-        state: "California"
+        guest_id: 2,
+        event_id: 3,
 
+      },
+    }
+
+    shop: {
+      5: {
+        id: 5,
+        boba_shop_name: "Boba Guys",
+        city: "San Francisco"
       },
     }
   },
 
   ui: {
-    loading: true/false
     join event: onclick
     dashboard: current users scheduled events
   },
@@ -43,6 +52,6 @@
     event seats: ["This event is FULL.Sorry!"]
 
   },
-  session: { currentUserId: 11 }
+  session: { currentUserId: 1 }
 }
 ```
