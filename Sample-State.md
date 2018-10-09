@@ -35,7 +35,7 @@
   ui: {
     loading: true/false
     join event: onclick
-    dashboard: current user's scheduled events
+    dashboard: current users scheduled events
   },
 
   errors: {
