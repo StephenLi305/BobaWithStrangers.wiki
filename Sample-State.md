@@ -5,12 +5,18 @@
       1: {
         id: 1,
         name: "Tiffani Pak"
-        email: "tiffanipak@gmail.com",
+        email: "tpak@gmail.com",
       },
       2: {
         id: 2,
         name: "David Webz"
         email: "dWebz@gmail.com",
+      },
+
+      3: {
+        id: 3,
+        name: "Stephen Li"
+        email: "SLi@gmail.com",
       },
     }
     event: {
@@ -18,7 +24,6 @@
         id: 3,
         host_id: 1,
         shop_id: 5,
-        guests_table_id: 4,
         date: "10/31/2018",
         time: "7:00PM"
       },
@@ -29,14 +34,19 @@
         id: 4,
         guest_id: 2,
         event_id: 3,
+      },
 
+      5: {
+        id: 5,
+        guest_id: 3,
+        event_id: 3,
       },
     }
 
     shop: {
       5: {
         id: 5,
-        boba_shop_name: "Boba Guys",
+        boba_shop_name: "Bobaba Guys",
         city: "San Francisco"
       },
     }
