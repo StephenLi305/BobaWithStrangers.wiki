@@ -1,7 +1,7 @@
 Our components are organized as: 
 
 * `Root`
-* ....`App`
+  *   `App`
 * ........`NavBar`
 * ........(main components)
 * ........`Footer`
