@@ -26,15 +26,16 @@ column name     | data type | details
 `id`              | integer | not null, primary key
 `host_ id`        | integer | not null, foreign key
 `shop_id`         | integer | not null, foreign key
-`guest_id`        | integer | not null
+`guests_table_id`  | integer | not null, foreign key
 `date`            | date    | not null
 `time`            | time    | not null
 
-* `Event has_many GuestsJoinTable`
+* `Event has_one GuestsJoinTable`
 * `Event has_many Guests through GuestJoinTable`
 
 * `host_id belongs to Host`
 * `shop_id belongs to Shop`
+* `guests_table_id belongs to GuestJoinTable`
 
 
 ## `GuestJoinTable`
@@ -43,6 +44,8 @@ column name     | data type | details
 `id`             | integer | not null, primary key
 `guest_id`       | integer | not null, foreign key
 `event_id`       | integer | not null, foreign key
+
+* `GuestJoinTable has_one Event`
 
 * `guests_id belongs to User`
 * `event_id belongs to Event`
@@ -55,7 +58,7 @@ column name     | data type | details
 `boba_shop_name`  | string    | not null
 `city`            | string    | not null
 
-* `Shop has many Events`
+* `Shop has_many Events`
 
 ***
 Bonus
