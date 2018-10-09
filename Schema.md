@@ -11,8 +11,9 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
-* `Host has one Event`
-* `Guest has many Events`
+* `Host has_one Event`
+* `Guest has_many GuestJoinTable`
+* `Guest has_many Events through GuestJoinTable`
 
 
 * index on `email, unique: true`
@@ -23,16 +24,16 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer | not null, primary key
-`host_ id`        | integer | not null,
-`shop_id`         | integer | not null,
+`host_ id`        | integer | not null, foreign key
+`shop_id`         | integer | not null, foreign key
 `guest_id`        | integer | not null
 `date`            | date    | not null
 `time`            | time    | not null
 
-* `Event has many Guests`
+* `Event has_many GuestsJoinTable`
+* `Event has_many Guests through GuestJoinTable`
 
-
-* `host_id belongs to User`
+* `host_id belongs to Host`
 * `shop_id belongs to Shop`
 
 
@@ -40,8 +41,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`             | integer | not null, primary key
-`guest_id`       | integer | not null,
-`event_id`       | integer | not null,
+`guest_id`       | integer | not null, foreign key
+`event_id`       | integer | not null, foreign key
 
 * `guests_id belongs to User`
 * `event_id belongs to Event`
