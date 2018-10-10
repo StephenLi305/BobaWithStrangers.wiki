@@ -9,11 +9,11 @@ Our components are organized as:
 All the main components rendered here
 
 * `/`
- * `HomeContainer`
+  * `HomeContainer`
 * `/signup`
- * `SessionForm`
+  * `SessionForm`
 * `/signin`
- * `SessionForm`
+  * `SessionForm`
 * `/profile`
   * `WelcomeComponent`
   * `JoinEventComponent`
