@@ -1,7 +1,6 @@
 # `users`
 
 * `POST /signup` - sign up new user
-* `GET /profile` - return user data (events join/ waitlist)
 
 ***
 
