@@ -1,32 +1,29 @@
-Our components are organized as: 
+Our components are organized as:
 
 * `Root`
-  *   `App`
-* ........`NavBar`
-* ........(main components)
-* ........`Footer`
+  * `App`
+   * `NavBar`
+   * (main components)
+   * `Footer`
 ***
-All the main components rendered here.
+All the main components rendered here
 
 * `/`
-* ....`HomeContainer`
+ * `HomeContainer`
 * `/signup`
-* ....`SessionForm`
+ * `SessionForm`
 * `/signin`
-* ....`SessionForm`
-* `/about`
-* ....`AboutContainer`
+ * `SessionForm`
 * `/profile`
-* ....`JoinEventComponent`
-* ....`WaitListComponent`
-* ....`WelcomeComponent`
+  * `WelcomeComponent`
+  * `JoinEventComponent`
+  * `WaitListComponent`
 * `/bobatimes`
-* ....`City Widget`
-* ........`EventContainer`
-* ............`EventItemContainer`
+  * `City Widget`
+  * `EventContainer`
+    * `EventItemContainer`
 * `/bobatimes/id`
-* ....`EventItemComponent`
-* ....`UserInfoComponent`
-* ....`AboutComponent`
-* ....`HostInfContainer`
-
+  * `EventItemComponent`
+  * `UserInfoComponent`
+  * `AboutComponent`
+  * `HostingContainer`
