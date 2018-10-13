@@ -26,8 +26,7 @@ column name     | data type | details
 `id`              | integer | not null, primary key
 `host_ id`        | integer | not null, foreign key
 `shop_id`         | integer | not null, foreign key
-`date`            | date    | not null
-`time`            | time    | not null
+`date/time`            | timestamp    | not null
 
 * `Event has_one GuestsJoinTable`
 * `Event has_many Guests through GuestJoinTable`
