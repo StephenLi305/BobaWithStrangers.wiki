@@ -10,7 +10,7 @@
 * `DELETE /` - logout user and redirect to `/` page
 
 ***
-# `create_event`
+# `boba time event`
 
 * `POST /bobatimes` - create new boba event
 * `PATCH /bobatimes/:id` - update boba event data
