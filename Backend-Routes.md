@@ -13,6 +13,7 @@
 # `boba time event (Host)`
 
 * `POST /bobatimes` - create new boba event
+* `GET /bobatimes` - return all boba times
 * `PATCH /bobatimes/:id` - update boba event data
 * `DELETE /bobatimes/:id` - cancel boba event
 ***
