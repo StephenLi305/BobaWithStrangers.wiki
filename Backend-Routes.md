@@ -10,16 +10,16 @@
 * `DELETE /` - logout user and redirect to `/` page
 
 ***
-# `boba time event`
+# `boba time event (Host)`
 
 * `POST /bobatimes` - create new boba event
 * `PATCH /bobatimes/:id` - update boba event data
 * `DELETE /bobatimes/:id` - cancel boba event
 ***
 
-# `join_event`
+# `join_event (Guest)`
 
 * `POST /bobatimes/:id` - join a boba event
 * `GET /bobatimes/:id` - return boba event data
-* `DELETE /bobatimes/:id` -cancel a boba event
+* `PATCH /bobatimes/:id` - remove guest from a boba event / updating guest list
 ***
