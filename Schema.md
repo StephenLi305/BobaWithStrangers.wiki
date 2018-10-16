@@ -8,6 +8,8 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `name`            | string    | not null,
 `email`           | string    | not null, indexed, unique
+`bio`           | string    | 
+`image_url`           | string    | 
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
@@ -26,7 +28,9 @@ column name     | data type | details
 `id`              | integer | not null, primary key
 `host_ id`        | integer | not null, foreign key
 `shop_id`         | integer | not null, foreign key
-`date/time`            | timestamp    | not null
+`date`       | date  | not null
+`time`       | time  | not null
+`max_cap`       | integer  | not null
 
 * `Event has_one GuestsJoinTable`
 * `Event has_many Guests through GuestJoinTable`
@@ -50,8 +54,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`boba_shop_name`  | string    | not null
-`address`            | string    | not null
+`name and address`| string    | not null
 `city`            | string    | not null
 
 * `Shop has_many Events`
