@@ -10,7 +10,7 @@
 * `DELETE /` - logout user and redirect to `/` page
 
 ***
-# `boba time event (Host)`
+# `boba_time_event (Host)`
 
 * `POST /bobatimes` - create new boba event
 * `GET /bobatimes` - return all boba times
