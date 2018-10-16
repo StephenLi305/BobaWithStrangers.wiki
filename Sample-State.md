@@ -6,17 +6,23 @@
         id: 1,
         name: "Tiffani Pak"
         email: "tpak@gmail.com",
+        bio:"",
+        image_url:""
       },
       2: {
         id: 2,
-        name: "David Webz"
+        name: "David Webz",
         email: "dWebz@gmail.com",
+        bio:"",
+        image_url:""
       },
 
       3: {
         id: 3,
-        name: "Stephen Li"
+        name: "Stephen Li",
         email: "SLi@gmail.com",
+        bio:"",
+        image_url:""
       },
     }
     event: {
@@ -25,7 +31,8 @@
         host_id: 1,
         shop_id: 5,
         date: "10/31/2018",
-        time: "7:00PM"
+        time: "7:00PM",
+        max_cap:"5"
       },
     }
 
