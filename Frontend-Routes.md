@@ -27,3 +27,5 @@ All the main components rendered here
   * `UserInfoComponent`
   * `AboutComponent`
   * `HostingContainer`
+* `/create`
+  * `CreateForm`
