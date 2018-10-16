@@ -54,7 +54,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`name and address`| string    | not null
+`boba_shop`| string    | not null
+`address`| string    | not null
 `city`            | string    | not null
 
 * `Shop has_many Events`
