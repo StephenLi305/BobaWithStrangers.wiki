@@ -18,7 +18,7 @@
 * `DELETE /bobatimes/:id` - cancel boba event
 ***
 
-# `join_event (Guest)`
+# `guest_join_table (Guest)`
 
 * `POST /bobatimes/:id` - join a boba event
 * `GET /bobatimes/:id` - return boba event data
